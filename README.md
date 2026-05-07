@@ -66,3 +66,9 @@ Open the Streamlit URL shown in terminal (usually http://localhost:8501).
 In the Streamlit sidebar, enable **Show RAG evidence** to display the retrieved evidence chunks used for:
 - each paper summary (per-paper RAG)
 - the mini-review synthesis (global RAG)
+
+
+ ### Contributers:
+[Promita](https://github.com/promita1) , 
+[Harshita Ajmani](https://github.com/HarshitaAjmani) , 
+[Ashee Mishra]
